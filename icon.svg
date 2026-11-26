@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="pgvector for PostgreSQL">
+  <rect x="16" y="16" width="224" height="224" rx="45" fill="#344066"/>
+  <path d="M62 178V67m0 111h128M76 161l90-63m-30 4 31-6-15 28" fill="none" stroke="#d8e3ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/>
+  <circle cx="92" cy="102" r="9" fill="#a2b0e4"/>
+  <circle cx="121" cy="125" r="9" fill="#a2b0e4"/>
+  <circle cx="196" cy="74" r="9" fill="#faaf78"/>
+</svg>
