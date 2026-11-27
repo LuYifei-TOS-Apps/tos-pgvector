@@ -1,7 +1,7 @@
 {
   "id": "pgvector",
-  "recipe": "pgvector-v1",
-  "version": "0.8.7.1",
+  "recipe": "pgvector-v2",
+  "version": "0.8.7.2",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-pgvector#readme",
   "official": "https://github.com/pgvector/pgvector",
@@ -13,21 +13,21 @@
       "auth": "pgvector contributors",
       "descript": "Store vector data and run nearest-neighbor queries in PostgreSQL 18.",
       "important": "Connect to PostgreSQL on port 19216. See the guide for the generated password.",
-      "release_note": "Initial TOS package based on pgvector 0.8.7 and PostgreSQL 18."
+      "release_note": "Run first-start initialization and the application as non-root users."
     },
     "zh-cn": {
       "name": "pgvector for PostgreSQL",
       "auth": "pgvector 贡献者",
       "descript": "在 PostgreSQL 18 中存储向量并执行最近邻查询。",
       "important": "通过 19216 端口连接 PostgreSQL，初始口令获取方式见使用说明。",
-      "release_note": "基于 pgvector 0.8.7 和 PostgreSQL 18 的首个 TOS 版本。"
+      "release_note": "首次初始化和应用服务均以非 root 用户运行。"
     },
     "zh-hk": {
       "name": "pgvector for PostgreSQL",
       "auth": "pgvector 貢獻者",
       "descript": "在 PostgreSQL 18 中儲存向量並執行最近鄰查詢。",
       "important": "透過 19216 連接埠連線 PostgreSQL，初始密碼取得方式請參閱使用說明。",
-      "release_note": "以 pgvector 0.8.7 和 PostgreSQL 18 為基礎的首個 TOS 版本。"
+      "release_note": "首次初始化和應用服務均以非 root 使用者執行。"
     }
   }
 }
